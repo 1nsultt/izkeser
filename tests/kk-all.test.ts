@@ -1,0 +1,16 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {existsSync,readFileSync} from 'node:fs';
+import {chapter1} from '../src/data/chapter1.ts';import {chapter2} from '../src/data/chapter2.ts';import {chapter3} from '../src/data/chapter3.ts';import {chapter4} from '../src/data/chapter4.ts';import {chapter5} from '../src/data/chapter5.ts';
+import {kkChapter1} from '../src/data/chapter1.kk.ts';import {kkChapter2} from '../src/data/chapter2.kk.ts';import {kkChapter3} from '../src/data/chapter3.kk.ts';import {kkChapter4} from '../src/data/chapter4.kk.ts';import {kkChapter5} from '../src/data/chapter5.kk.ts';
+import {training} from '../src/data/training.ts';import {kkTraining} from '../src/data/training.kk.ts';import {bonus,kkBonus} from '../src/data/bonus.ts';import {newsByCase} from '../src/news.ts';import {evaluateVerdict,shareText,validateCase} from '../src/engine.ts';import type {Case,Progress} from '../src/types.ts';
+const ru=[...chapter1,...chapter2,...chapter3,...chapter4,...chapter5,training,bonus];const kk=[...kkChapter1,...kkChapter2,...kkChapter3,...kkChapter4,...kkChapter5,kkTraining,kkBonus];
+test('40 daily cases + bonus + tutorial translated',()=>{assert.equal(ru.length,42);assert.equal(kk.length,42);assert.deepEqual(kk.map(c=>c.id),ru.map(c=>c.id))});
+for(let i=0;i<ru.length;i++)test(ru[i].id+': kk semantic proof parity, asset lookup, localization',()=>{
+ const a=ru[i],b=kk[i];assert.deepEqual(validateCase(b),[]);assert.equal(a.id,b.id);assert.equal(a.incidentTime,b.incidentTime);assert.equal(a.duration,b.duration);assert.equal(a.difficulty,b.difficulty);
+ assert.deepEqual(a.suspects.map(s=>s.id),b.suspects.map(s=>s.id));assert.deepEqual(a.evidence.map(e=>[e.id,e.kind,e.time]),b.evidence.map(e=>[e.id,e.kind,e.time]));assert.deepEqual(a.solution.requiredEvidenceIds,b.solution.requiredEvidenceIds);assert.equal(a.solution.suspectId,b.solution.suspectId);
+ assert.notEqual(a.intro,b.intro);assert.notEqual(a.solution.explanation,b.solution.explanation);assert.ok(b.hints.every((h,j)=>h!==a.hints[j]));assert.ok(b.evidence.every((e,j)=>e.body!==a.evidence[j].body||e.detail!==a.evidence[j].detail));
+ for(const e of b.evidence){if(e.visual)assert.ok(existsSync('public/'+e.visual.replace(/^\//,'')),e.visual)}
+ const cover=a.id==='training'?'chapter1.webp':a.id+(a.id!=='bonus'&&+a.id.slice(1)<=24?'.kk':'')+'.svg';assert.ok(existsSync('public/art/'+cover),cover)
+ const p:Progress={opened:a.evidence.map(e=>e.id),pinned:[],notes:'',hints:0,attempts:0};
+ const v=evaluateVerdict(a,p,a.solution.suspectId,a.solution.requiredEvidenceIds);const w=evaluateVerdict(b,p,b.solution.suspectId,b.solution.requiredEvidenceIds,new Date(v.finishedAt));assert.deepEqual(v,w);assert.ok(v.correct);const text=shareText(b,w,'kk');assert.match(text,/Ізкесер/);assert.ok(text.includes(b.title)&&!text.includes(b.solution.suspectId));
+});
+test('seven news-inspired fictional stories linked to trusted source, others original',()=>{assert.equal(Object.keys(newsByCase).length,7);for(const [id,n] of Object.entries(newsByCase)){assert.ok(ru.some(c=>c.id===id));assert.match(n.url,/^https:\/\/(www\.gov\.kz|astanatimes\.com)\//);assert.notEqual(n.ru,n.kk);assert.ok(n.date.startsWith('2026'))}assert.ok(ru.filter(c=>!newsByCase[c.id]).length>Object.keys(newsByCase).length)});

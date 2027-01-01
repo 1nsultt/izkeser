@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 424" role="img"><title>ЖӘДІГЕР 04 / ШЫНЫ АСТЫНДАҒЫ ЖИЕК</title><desc>ҮСТІНЕН ҚАРАҒАНДА    •    ЖИЕКТЕГІ ЗЫҒЫР ЖІП</desc>
+    <defs>
+    <linearGradient id="metal" x2="1" y2=".5"><stop stop-color="#666d66"/><stop offset=".3" stop-color="#c9c6ab"/><stop offset=".56" stop-color="#818c7d"/><stop offset=".85" stop-color="#c5c2a4"/><stop offset="1" stop-color="#626d62"/></linearGradient>
+    <pattern id="paper" width="9" height="11" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#101819" opacity=".18"/><path d="M5 5h2" stroke="#fff" opacity=".11"/></pattern>
+    <pattern id="screen" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 2H5" stroke="#141e21" stroke-width=".6" opacity=".37"/></pattern>
+    <style>text{font-family:monospace;fill:#222e31} .tag{font-size:15px;letter-spacing:2px} .sm{font-size:19px} .big{font-size:31px;font-weight:bold}</style></defs>
+    <rect width="760" height="424" fill="#d6d0bb"/><rect x="15" y="15" width="730" height="394" rx="2" stroke="#344047" fill="none" opacity=".55"/>
+    <text x="32" y="49" class="tag">ЖӘДІГЕР 04 / ШЫНЫ АСТЫНДАҒЫ ЖИЕК</text><path d="M32 61H728" stroke="#73726b"/>
+    <defs><pattern id="yarn" width="12" height="9" patternUnits="userSpaceOnUse"><path d="M0 2h12M0 7h12" stroke="#3b586d" stroke-width="1.8"/><path d="M2 0v9M8 0v9" stroke="#557387" stroke-width="1.4"/></pattern></defs>
+    <rect x="58" y="89" width="629" height="245" fill="#5c6a65"/><path d="M87 102l469 9 36 207-510-4z" fill="#263f54"/><path d="M87 102l469 9 36 207-510-4z" fill="url(#yarn)"/>
+    <path d="M104 158l51 44 55-44 56 44 56-44 55 44 55-44 55 44 41-37M106 177l49 42 55-44 56 44 56-44 55 44 55-44 54 44 45-40" stroke="#a7a790" stroke-width="5" fill="none"/>
+    <path d="M548 111l35 207M556 111l35 207" stroke="#dece94" stroke-width="4" fill="none"/><path d="M579 111l35 207" stroke="#2c4559" opacity=".28" stroke-width="9"/><path d="M636 88l-55 58M655 91l-41 41" stroke="#e5e2cd" stroke-width="4" opacity=".37"/><rect x="15" y="15" width="730" height="394" fill="url(#paper)" pointer-events="none"/>
+    <path d="M32 359H728" stroke="#73726b"/><text x="32" y="389" class="tag">ҮСТІНЕН ҚАРАҒАНДА    •    ЖИЕКТЕГІ ЗЫҒЫР ЖІП</text></svg>

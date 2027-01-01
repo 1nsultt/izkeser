@@ -1,0 +1,11 @@
+import type {RoomSave} from './suspect-room';
+import type {SuspectSave} from './suspect-mode';
+export type EvidenceKind = 'photo' | 'chat' | 'document' | 'map' | 'timeline' | 'recording';
+export type Evidence = {id:string; kind:EvidenceKind; title:string; time:string; source:string; body:string; detail:string; visual?:string};
+export type Suspect = {id:string; name:string; role:string; statement:string; initials:string; color:string};
+export type Case = {id:string; title:string; subtitle:string; location:string; incidentTime:string; difficulty:1|2|3; duration:number; intro:string; suspects:Suspect[]; evidence:Evidence[]; solution:{suspectId:string; requiredEvidenceIds:string[]; explanation:string; whyOthers:string; reveal:string}; hints:[string,string,string]; chapter:string};
+export type Verdict = {suspectId:string; evidenceIds:string[]; correct:boolean; score:number; attempts:number; hints:number; finishedAt:string};
+export type ReconstructionProgress = {phase:0|1|2|3|4;marks:number[];view:number;zoom:number;dossiers:number[];lead:string;proof:string[];mistakes:number};
+export type Progress = {opened:string[]; pinned:string[]; notes:string; hints:number; attempts:number; verdict?:Verdict; startedAt?:string; interviewed?:string[]; reconstruction?:ReconstructionProgress};
+export type Player = {version:1; progress:Record<string,Progress>; sound:boolean; reducedMotion:boolean; suspect?:SuspectSave; suspectRoom?:RoomSave};
+export const emptyProgress=():Progress=>({opened:[],pinned:[],notes:'',hints:0,attempts:0});

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 424" role="img"><title>ОПТИКА 08 / АШЫҚХАТТЫҢ АРТЫ</title><desc>ҚЫЗЫЛ СЫЗЫҚ ЖИЕКТІ 18 ММ ТҰСЫНДА ҚИЯДЫ</desc>
+    <defs>
+    <linearGradient id="metal" x2="1" y2=".5"><stop stop-color="#666d66"/><stop offset=".3" stop-color="#c9c6ab"/><stop offset=".56" stop-color="#818c7d"/><stop offset=".85" stop-color="#c5c2a4"/><stop offset="1" stop-color="#626d62"/></linearGradient>
+    <pattern id="paper" width="9" height="11" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#101819" opacity=".18"/><path d="M5 5h2" stroke="#fff" opacity=".11"/></pattern>
+    <pattern id="screen" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 2H5" stroke="#141e21" stroke-width=".6" opacity=".37"/></pattern>
+    <style>text{font-family:monospace;fill:#222e31} .tag{font-size:15px;letter-spacing:2px} .sm{font-size:19px} .big{font-size:31px;font-weight:bold}</style></defs>
+    <rect width="760" height="424" fill="#d6d0bb"/><rect x="15" y="15" width="730" height="394" rx="2" stroke="#344047" fill="none" opacity=".55"/>
+    <text x="32" y="49" class="tag">ОПТИКА 08 / АШЫҚХАТТЫҢ АРТЫ</text><path d="M32 61H728" stroke="#73726b"/>
+    <path d="M80 108l343-15 7 22-11 13 14 18-10 19 17 16-13 22 9 23-15 23 12 17-9 21 11 20-351 20z" fill="#ebd7af" stroke="#847456" stroke-width="3"/>
+    <path d="M117 258L431 209" fill="none" stroke="#9d4141" stroke-width="4"/><path d="M116 156l190-9m-189 26 149-7" stroke="#9e977e" stroke-width="2"/>
+    <path d="M478 208v99m-10-99h20m-20 99h20" stroke="#323d38" stroke-width="2"/><text x="500" y="266" class="big">18 мм</text>
+    <path d="M429 209h41m-40 97h40" fill="none" stroke="#4b554e" stroke-dasharray="4 5"/><rect x="15" y="15" width="730" height="394" fill="url(#paper)" pointer-events="none"/>
+    <path d="M32 359H728" stroke="#73726b"/><text x="32" y="389" class="tag">ҚЫЗЫЛ СЫЗЫҚ ЖИЕКТІ 18 ММ ТҰСЫНДА ҚИЯДЫ</text></svg>

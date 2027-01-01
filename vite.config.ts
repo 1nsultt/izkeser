@@ -1,0 +1,3 @@
+import {defineConfig} from 'vite';
+import react from '@vitejs/plugin-react';
+export default defineConfig({plugins:[react()],base:'./',build:{target:'es2022',assetsInlineLimit:0,rollupOptions:{output:{manualChunks(id){if(/\/src\/data\/chapter[1-5](?:\.kk)?\.ts$/.test(id))return id.endsWith('.kk.ts')?'cases-kk':'cases-ru';if(id.includes('node_modules')&&(id.includes('/react/')||id.includes('/react-dom/')||id.includes('/scheduler/')))return 'react';if(id.includes('node_modules')&&(id.includes('/motion/')||id.includes('/framer-motion/')||id.includes('/motion-dom/')||id.includes('/motion-utils/')))return 'motion';}}}}});

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 424" role="img"><title>ТАСПА 07 / К АРНАСЫ</title><desc>ТОР АРАЛЫҒЫ — 10 СЕКУНД</desc>
+    <defs>
+    <linearGradient id="metal" x2="1" y2=".5"><stop stop-color="#666d66"/><stop offset=".3" stop-color="#c9c6ab"/><stop offset=".56" stop-color="#818c7d"/><stop offset=".85" stop-color="#c5c2a4"/><stop offset="1" stop-color="#626d62"/></linearGradient>
+    <pattern id="paper" width="9" height="11" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#101819" opacity=".18"/><path d="M5 5h2" stroke="#fff" opacity=".11"/></pattern>
+    <pattern id="screen" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 2H5" stroke="#141e21" stroke-width=".6" opacity=".37"/></pattern>
+    <style>text{font-family:monospace;fill:#222e31} .tag{font-size:15px;letter-spacing:2px} .sm{font-size:19px} .big{font-size:31px;font-weight:bold}</style></defs>
+    <rect width="760" height="424" fill="#d6d0bb"/><rect x="15" y="15" width="730" height="394" rx="2" stroke="#344047" fill="none" opacity=".55"/>
+    <text x="32" y="49" class="tag">ТАСПА 07 / К АРНАСЫ</text><path d="M32 61H728" stroke="#73726b"/>
+    <defs><pattern id="grid" width="60" height="22" patternUnits="userSpaceOnUse"><path d="M0 0h60v22" fill="none" stroke="#a6ada1" stroke-width="1"/></pattern></defs>
+    <rect x="80" y="105" width="597" height="197" fill="#ece5cc" stroke="#8e8c79"/><rect x="80" y="105" width="597" height="197" fill="url(#grid)"/>
+    <path d="M90 268H262L270 258L277 147L284 257L291 268H443L450 257L457 147L463 257L470 268H667" fill="none" stroke="#8b3735" stroke-width="3"/>
+    <path d="M277 302v11m180-11v11" stroke="#544f42"/><text x="225" y="337" class="sm">12:06:00</text><text x="412" y="337" class="sm">12:06:30</text><text x="94" y="134" class="tag">К</text><rect x="15" y="15" width="730" height="394" fill="url(#paper)" pointer-events="none"/>
+    <path d="M32 359H728" stroke="#73726b"/><text x="32" y="389" class="tag">ТОР АРАЛЫҒЫ — 10 СЕКУНД</text></svg>

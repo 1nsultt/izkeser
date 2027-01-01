@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 424" role="img"><title>ЖОСПАР 06 / ВАГОН КУПЕСІ</title><desc>БАТЫС — СОЛ ЖАҚТА    •    ҮСТІНЕН ҚАРАҒАНДА</desc>
+    <defs>
+    <linearGradient id="metal" x2="1" y2=".5"><stop stop-color="#666d66"/><stop offset=".3" stop-color="#c9c6ab"/><stop offset=".56" stop-color="#818c7d"/><stop offset=".85" stop-color="#c5c2a4"/><stop offset="1" stop-color="#626d62"/></linearGradient>
+    <pattern id="paper" width="9" height="11" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#101819" opacity=".18"/><path d="M5 5h2" stroke="#fff" opacity=".11"/></pattern>
+    <pattern id="screen" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 2H5" stroke="#141e21" stroke-width=".6" opacity=".37"/></pattern>
+    <style>text{font-family:monospace;fill:#222e31} .tag{font-size:15px;letter-spacing:2px} .sm{font-size:19px} .big{font-size:31px;font-weight:bold}</style></defs>
+    <rect width="760" height="424" fill="#d6d0bb"/><rect x="15" y="15" width="730" height="394" rx="2" stroke="#344047" fill="none" opacity=".55"/>
+    <text x="32" y="49" class="tag">ЖОСПАР 06 / ВАГОН КУПЕСІ</text><path d="M32 61H728" stroke="#73726b"/>
+    <path d="M132 96H612V325H132Z" fill="#b7c6bd" stroke="#394d51" stroke-width="4"/><path d="M153 117h363v66H153zM153 238h363v66H153z" fill="#849a90" stroke="#4e6661" stroke-width="2"/>
+    <path d="M137 176v72" stroke="#d1edec" stroke-width="12"/><path d="M214 185h250v51H214z" fill="#d0b48b" stroke="#685d46" stroke-width="2"/><text x="304" y="217" class="sm">ҮСТЕЛ</text>
+    <path d="M539 101h64v218h-64z" fill="#dbd6bf"/><text transform="translate(577 267) rotate(-90)" class="sm">ӨТПЕ ЖОЛ</text>
+    <g style="font:bold 28px monospace"><text x="203" y="160">1</text><text x="429" y="160">2</text><text x="203" y="280">3</text><text x="429" y="280">4</text></g>
+    <text x="291" y="89" class="tag">СОЛТҮСТІК</text><text x="312" y="346" class="tag">ОҢТҮСТІК</text><text transform="translate(106 240) rotate(-90)" class="sm">ТЕРЕЗЕ</text><rect x="15" y="15" width="730" height="394" fill="url(#paper)" pointer-events="none"/>
+    <path d="M32 359H728" stroke="#73726b"/><text x="32" y="389" class="tag">БАТЫС — СОЛ ЖАҚТА    •    ҮСТІНЕН ҚАРАҒАНДА</text></svg>

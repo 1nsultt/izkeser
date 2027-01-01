@@ -1,0 +1,34 @@
+.iz-account{position:fixed;inset:0;margin:auto;padding:0;border:1px solid #8c806b;border-radius:5px;width:min(440px,calc(100% - 30px));max-width:100dvw;max-height:calc(100dvh - 34px);overscroll-behavior:contain;overflow-y:auto;color:#25343a;background:#eae3d3;color-scheme:light;box-shadow:0 24px 85px #020b13aa;font-family:var(--body,Arial,sans-serif)}
+.iz-account::backdrop{background:#091116b8}
+.iz-account__inner{padding:clamp(20px,5vw,32px);border-top:5px solid #b95040;background:linear-gradient(95deg,#d9ceba 0%,#eee7d9 3%,#e8dfcb 100%)}
+.iz-account__heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:14px}
+.iz-account__imprint{display:flex;align-items:center;gap:9px;color:#813e34;font:600 10px/1.4 var(--mono,monospace);letter-spacing:.08em}
+.iz-account__imprint svg{flex:none}
+.iz-account__close{display:grid;place-items:center;border:1px solid #9d9584;width:44px;min-width:44px;height:44px;border-radius:2px}
+.iz-account h2{font:630 clamp(30px,7vw,42px)/1.1 var(--display,Arial,sans-serif);letter-spacing:-.02em;margin:0 0 18px}
+.iz-account__body{border-block:1px solid #ada38f;padding:18px 0}
+.iz-account p{font-size:14px;line-height:1.55;color:#3b4b4e}
+.iz-account__guest{font-size:16px;display:block;margin-bottom:5px}
+.iz-account__providers{display:grid;gap:9px;margin-top:16px}
+.iz-account__providers button,.iz-account__signout{display:flex;align-items:center;gap:11px;min-height:52px;width:100%;padding:10px 14px;text-align:left;border:1px solid #686c63;border-radius:2px;background:#fcf9ef;color:#172b34;font-weight:700}
+.iz-account__providers button span{flex:1}
+.iz-account__providers small,.iz-account__identity small{display:block;font-size:11px;line-height:1.4;font-weight:550;letter-spacing:.025em;color:#4e605f}
+.iz-account__providers button:disabled{opacity:1;background:#e4dece;color:#4f5958;border-style:dashed;border-color:#988f7d}
+.iz-account button:enabled:hover{background:#e2d7be}
+.iz-account button:focus-visible{outline:3px solid #37677b;outline-offset:2px}
+.iz-account__identity{display:flex;align-items:center;gap:10px;color:#2a564c;margin-bottom:16px;overflow-wrap:anywhere}
+.iz-account__identity svg{flex:none}
+.iz-account__identity strong{display:block;margin-top:3px}
+.iz-account__signout{width:auto;min-height:44px;font-size:13px}
+.iz-account footer{padding-top:14px}
+.iz-account footer p,.iz-account p.iz-account__status{font-size:12px}
+.iz-account__continue{margin-top:12px;min-height:44px;padding:9px 12px;font-weight:700;text-decoration:underline;text-underline-offset:.2em}
+.iz-account p.iz-account__error{padding:10px;margin-top:12px;background:#f7e1d6;color:#852d24;border-left:3px solid #a74536}
+.iz-account p.iz-account__status{margin-top:10px}
+@media (max-width:520px){.iz-account{margin:auto auto max(10px,env(safe-area-inset-bottom));width:calc(100% - 20px);max-height:calc(100dvh - 20px - env(safe-area-inset-top) - env(safe-area-inset-bottom))}.iz-account__continue{width:100%}}
+.iz-auth-google{width:100%;min-height:0;display:flex;justify-content:flex-start;overflow:hidden}
+.iz-auth-google[data-state=ready]{min-height:44px;align-items:center}
+.iz-auth-caption{margin:4px 0;color:#4e605f;font:550 11px/1.45 var(--body)}
+.iz-auth-fallback{font-size:12px;color:#4e605f}
+.iz-auth-fallback summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:6px 0}
+.iz-auth-fallback button{margin-top:6px;min-height:44px;font-size:12px}

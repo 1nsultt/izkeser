@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 424" role="img"><title>КАДР  01 / ОКНО ВЫДАЧИ</title><desc>20:16:00    •    КОНТРОЛЬНЫЙ ОТПЕЧАТОК</desc>
+    <defs>
+    <linearGradient id="metal" x2="1" y2=".5"><stop stop-color="#666d66"/><stop offset=".3" stop-color="#c9c6ab"/><stop offset=".56" stop-color="#818c7d"/><stop offset=".85" stop-color="#c5c2a4"/><stop offset="1" stop-color="#626d62"/></linearGradient>
+    <pattern id="paper" width="9" height="11" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#101819" opacity=".18"/><path d="M5 5h2" stroke="#fff" opacity=".11"/></pattern>
+    <pattern id="screen" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 2H5" stroke="#141e21" stroke-width=".6" opacity=".37"/></pattern>
+    <style>text{font-family:monospace;fill:#222e31} .tag{font-size:15px;letter-spacing:2px} .sm{font-size:19px} .big{font-size:31px;font-weight:bold}</style></defs>
+    <rect width="760" height="424" fill="#d6d0bb"/><rect x="15" y="15" width="730" height="394" rx="2" stroke="#344047" fill="none" opacity=".55"/>
+    <text x="32" y="49" class="tag">КАДР  01 / ОКНО ВЫДАЧИ</text><path d="M32 61H728" stroke="#73726b"/>
+    <path d="M32 73H728V345H32Z" fill="#655f50"/><path d="M42 77H709L644 335H105Z" fill="#858576" stroke="#b6b2a0" stroke-width="9"/><path d="M102 117H635L603 299H141Z" fill="#586057" stroke="#4b504a" stroke-width="7"/>
+    <g transform="rotate(-9 330 220)"><ellipse cx="320" cy="229" rx="146" ry="77" fill="#3a423c"/><ellipse cx="320" cy="217" rx="146" ry="77" fill="url(#metal)" stroke="#4d584e" stroke-width="4"/><ellipse cx="320" cy="217" rx="132" ry="65" fill="none" stroke="#657066" stroke-width="3"/><ellipse cx="320" cy="217" rx="95" ry="45" fill="none" stroke="#919989" stroke-width="2"/><rect x="269" y="199" width="102" height="38" fill="#d8cdaa"/><text x="285" y="227" class="big">А-19</text></g>
+    <rect x="486" y="103" width="123" height="81" rx="2" fill="#d7c7a6" transform="rotate(4 546 143)"/><text x="503" y="134" class="sm">ТАЛОН</text><text x="528" y="166" class="big">03</text><path d="M526 98h51v12h-51z" fill="#525851"/><rect x="32" y="73" width="696" height="272" fill="url(#screen)"/><rect x="15" y="15" width="730" height="394" fill="url(#paper)" pointer-events="none"/>
+    <path d="M32 359H728" stroke="#73726b"/><text x="32" y="389" class="tag">20:16:00    •    КОНТРОЛЬНЫЙ ОТПЕЧАТОК</text></svg>
